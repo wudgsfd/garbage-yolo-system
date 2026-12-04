@@ -1,0 +1,22 @@
+// 主题色与通用变量（环保风）
+:root {
+  --primary: #2E9E5B;
+  --primary-light: #34D399;
+  --primary-dark: #10B981;
+  --bg-page: #F5F7FA;
+  --card-bg: #FFFFFF;
+  --radius: 12px;
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.08);
+  --text-main: #1F2937;
+  --text-sub: #6B7280;
+  --border: #E5E7EB;
+
+  // 四分类配色（与后端字典一致）
+  --c-recyclable: #3B82F6;
+  --c-kitchen: #22C55E;
+  --c-hazardous: #EF4444;
+  --c-other: #6B7280;
+
+  --sidebar-width: 230px;
+  --sidebar-collapsed: 64px;
+}

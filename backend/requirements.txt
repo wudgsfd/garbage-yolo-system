@@ -1,0 +1,18 @@
+# ===== 核心依赖（必需：Flask 业务 / 鉴权 / ORM，兼容 Python 3.11 ~ 3.13）=====
+Flask==3.0.3
+flask-cors==4.0.1
+flask-sqlalchemy==3.1.1
+flask-jwt-extended==4.6.0
+pymysql==1.1.1
+python-dotenv==1.0.1
+werkzeug==3.0.3
+Pillow==13.0.0
+
+# ===== AI 推理依赖（可选；缺失时后端自动进入 mock 演示模式，系统仍可完整启动）=====
+# 如本机 Python 版本与下列轮子不兼容，可先注释本段，仅安装核心依赖跑通业务流程。
+# numpy>=1.26.4
+# opencv-python==4.10.0.84
+# onnxruntime==1.18.1
+# ultralytics==8.3.0
+# torch：CPU 版，请按 README 中对应 Python 版本单独安装（Windows CPU 示例）：
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
